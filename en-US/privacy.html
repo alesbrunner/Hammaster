@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HAMMASTER – Privacy Policy</title>
+<meta name="description" content="Keep track of what you have at home, what expires soon and what to buy. Fridge, freezers, pantry and cellar – shared with your whole household.">
+<meta property="og:title" content="HAMMASTER"><meta property="og:description" content="Keep track of what you have at home, what expires soon and what to buy. Fridge, freezers, pantry and cellar – shared with your whole household."><meta property="og:image" content="../img/banner.jpg">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head><body class="doc">
+<header><a class="brand" href="index.html"><img class="logo" src="../img/icon.png" alt="" width="40" height="40"><span><b>HAM</b>MASTER</span></a>
+<a class="lang" href="../cs-CZ/" onclick="try{localStorage.setItem('lang','cs')}catch(e){}">Čeština</a></header>
+<main><article><a class="back" href="index.html">← Back to home page</a><h1>Privacy Policy</h1><p class="muted">Last updated: December 22, 2026</p>
+<p>HAMMASTER is an app for keeping track of food at home. This policy explains what data the app processes and why. The app contains no ads or analytics and does not sell data.</p>
+<h2>Account and sign-in</h2>
+<ul>
+<li>You can sign in with a Google account or continue without an account (anonymous account). Sign-in is provided by Google Firebase Authentication.</li>
+<li>With a Google account the app receives your name and e-mail. Your name is shown to other members of your household (you can change it in Settings); your e-mail is not.</li>
+</ul>
+<h2>Household data</h2>
+<ul>
+<li>Stock, locations, the shopping list, receipts (store, date, items, prices) and change history are stored in Google Cloud Firestore (EU server – Frankfurt) so that all household members can see them on multiple phones.</li>
+<li>Only household members can access household data. A person becomes a member only by entering an invitation code; the founder can remove members.</li>
+<li>The app works offline – changes are stored on the phone and sent when you are back online.</li>
+</ul>
+<h2>Camera and photos</h2>
+<ul>
+<li>Barcodes are read by Google code scanner and expiry dates from photos by Google ML Kit – both on the device.</li>
+<li>Photos of receipts and products are stored only temporarily on the phone. If you use AI features, the photo is sent for processing (see below) and is not stored in the household database.</li>
+</ul>
+<h2>AI features (optional)</h2>
+<ul>
+<li>Reading receipts, recognising products from photos, voice commands and recipe suggestions use Google's Gemini model via Firebase AI Logic. Only what the task needs is sent (the photo, the transcript of a voice command, food names).</li>
+<li>Voice commands are converted to text by the phone's speech recognition (Google); the app only receives the text.</li>
+<li>AI can be turned off in Settings; the core features do not depend on it.</li>
+</ul>
+<h2>Product database</h2>
+<p>For an unknown barcode the app queries Open Food Facts (openfoodfacts.org) – only the barcode number is sent.</p>
+<h2>Notifications</h2>
+<p>Notifications are created by the app on the phone. Notification settings apply only to your phone.</p>
+<h2>Deleting data</h2>
+<ul>
+<li>By leaving a household you lose access to its data. The founder can delete stock, locations and receipts directly in the app.</li>
+<li>You can request deletion of your account and all your data at any time by e-mail to <a href="mailto:alesbrunner91@gmail.com">alesbrunner91@gmail.com</a>; we will do so within 30 days.</li>
+</ul>
+<h2>Third-party services</h2>
+<p>Google Firebase (Authentication, Cloud Firestore, AI Logic, App Check), Google ML Kit and Open Food Facts. Their providers' privacy policies also apply.</p>
+<h2>Contact</h2>
+<p>Aleš Brunner, <a href="mailto:alesbrunner91@gmail.com">alesbrunner91@gmail.com</a></p>
+</article></main>
+<footer><div><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="licenses.html">Licenses</a></div>
+<div><a href="mailto:alesbrunner91@gmail.com">alesbrunner91@gmail.com</a></div><div>© 2026 Aleš Brunner</div></footer>
+</body></html>
