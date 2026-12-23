@@ -25,6 +25,12 @@ main>h2{margin:44px 0 16px;font-size:24px}
 .steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:10px}
 .steps li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 58px;position:relative}
 .steps li:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#292622;font-weight:800;display:flex;align-items:center;justify-content:center}
+.titled{display:flex;align-items:center;justify-content:center;gap:16px;text-align:left}
+.hicon{width:72px;height:72px;border-radius:16px;flex:none;box-shadow:0 6px 20px rgba(233,160,68,.25)}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px}
+.shots figure{margin:0;flex:0 0 210px;scroll-snap-align:start;text-align:center}
+.shots img{width:100%;border-radius:16px;border:1px solid var(--line);display:block}
+.shots figcaption{color:var(--muted);font-size:14px;margin-top:6px}
 .doc main{max-width:760px}
 article h1{font-size:30px}
 article h2{font-size:19px;margin-top:28px}
@@ -42,6 +48,9 @@ main{padding:0 14px 32px}
 .hero{padding:4px 0 18px}
 .banner{border-radius:14px}
 h1{font-size:30px;margin:20px 0 10px}
+.hicon{width:52px;height:52px;border-radius:12px}
+.titled{gap:12px}
+.shots figure{flex-basis:160px}
 .lead{font-size:16px}
 main>h2{margin:32px 0 12px;font-size:21px}
 .grid{grid-template-columns:1fr;gap:10px}
